@@ -28,4 +28,4 @@
 <a href="https://github.com/sushmita26de-debug/Retail-Sales-Dashboard-Aurora-Living/raw/main/Retail_Sales_Dashboard_Aurora_Living.pbit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/link-retail-template.png"><img src="assets/light/link-retail-template.png" alt="Power BI template" width="157"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/experience.png"><img src="assets/light/experience.png" alt="Experience. Noon, Apr 2025 - Nov 2025: Business Analyst (Apr 2025 - Nov 2025). Groww, Jul 2022 - Mar 2025: Business Analyst (Aug 2024 - Mar 2025); Associate Business Analyst (Jul 2023 - Jul 2024); Business Analyst Intern (Jul 2022 - Jun 2023)." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/experience.png"><img src="assets/light/experience.png" alt="Experience. Noon, Apr '25 - Nov '25: Business Analyst (Apr '25 - Nov '25). Groww, Jul '22 - Mar '25: Business Analyst (Aug '24 - Mar '25); Associate Business Analyst (Jul '23 - Jul '24); Business Analyst Intern (Jul '22 - Jun '23)." width="100%"></picture>

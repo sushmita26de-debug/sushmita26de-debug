@@ -1,7 +1,7 @@
-<h1 align="center">Sushmita</h1>
+<h1 align="center">Have you met Sushmita?</h1>
 
 <p align="center">
-  <b>Business Analyst</b><br>
+  <b>Yup, the Business Analyst.</b><br>
   SQL, Advanced Excel and Power BI. Previously at Groww and Noon.
 </p>
 

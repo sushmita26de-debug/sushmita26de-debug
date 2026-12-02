@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/about.png"><img src="assets/light/about.png" alt="Have you met Sushmita? Yup, the Business Analyst. Problem solver first, data person second. Sushmita digs into what's really holding a business back and then makes the data tell the story. Startup-trained at Groww and Noon, she moves fast, owns the problem and keeps levelling up." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/about.png"><img src="assets/light/about.png" alt="Have you met Sushmita? Yup, the Business Analyst. Problem solver first, data person second. She digs into what's really holding a business back and then makes the data tell the story. Startup-trained at Groww and Noon, she moves fast, owns the problem and keeps levelling up." width="100%"></picture>
 
 <p>
 <a href="https://drive.google.com/file/d/1ZGgKYFkov0M7If_cG53-PLr_vG_v6svb/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-resume.png"><img src="assets/light/btn-resume.png" alt="Resume" width="118"></picture></a>
@@ -28,4 +28,4 @@
 <a href="https://github.com/sushmita26de-debug/Retail-Sales-Dashboard-Aurora-Living/raw/main/Retail_Sales_Dashboard_Aurora_Living.pbit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/link-retail-template.png"><img src="assets/light/link-retail-template.png" alt="Power BI template" width="157"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/experience.png"><img src="assets/light/experience.png" alt="Experience. Noon, Apr '25 - Nov '25: Business Analyst (Apr '25 - Nov '25). Groww, Jul '22 - Mar '25: Business Analyst (Aug '24 - Mar '25); Associate Business Analyst (Jul '23 - Jul '24); Business Analyst Intern (Jul '22 - Jun '23)." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/experience.png"><img src="assets/light/experience.png" alt="Work Experience. Noon, Apr '25 - Nov '25: Business Analyst (Apr '25 - Nov '25). Groww, Jul '22 - Mar '25: Business Analyst (Aug '24 - Mar '25); Associate Business Analyst (Jul '23 - Jul '24); Business Analyst Intern (Jul '22 - Jun '23)." width="100%"></picture>

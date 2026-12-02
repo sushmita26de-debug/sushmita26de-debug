@@ -33,6 +33,14 @@
 
 ### 📊 Featured projects
 
+#### [LendingClub Loan Risk Analytics](https://github.com/sushmita26de-debug/Loan-Risk-Analytics-LendingClub) · SQL + Power BI
+
+<a href="https://github.com/sushmita26de-debug/Loan-Risk-Analytics-LendingClub"><img src="lendingclub-loan-risk-overview.png" alt="Portfolio Risk Overview page of the LendingClub Power BI report: KPI cards, loan volume against interest and default rates by quarter, default curves by issue year, default rate by grade and a FICO by debt-to-income heatmap" width="100%"></a>
+
+Analysed 791,538 LendingClub loans (2013-2015) in PostgreSQL to find what drives default, whether the risk was priced and where to set the approval cutoff. The findings feed a 3-page Power BI report with a risk scorecard backtested on later loans and a cutoff simulator.
+
+📄 [Read the case study](https://github.com/sushmita26de-debug/Loan-Risk-Analytics-LendingClub/blob/main/README.pdf) · 🖼️ [See all three pages](https://github.com/sushmita26de-debug/Loan-Risk-Analytics-LendingClub/blob/main/Dashboard_Snapshots.pdf) · 🗂️ [Browse the SQL](https://github.com/sushmita26de-debug/Loan-Risk-Analytics-LendingClub/tree/main/sql) · ⬇️ [Download the Power BI template](https://github.com/sushmita26de-debug/Loan-Risk-Analytics-LendingClub/raw/main/LendingClub_Dashboard_Loan_Risk_Analytics.pbit)
+
 #### [Retail Performance & Customer Analytics Dashboard](https://github.com/sushmita26de-debug/Retail-Sales-Dashboard-Aurora-Living) · Power BI
 
 <a href="https://github.com/sushmita26de-debug/Retail-Sales-Dashboard-Aurora-Living"><img src="aurora-living-overview.png" alt="Overview page of the Aurora Living Power BI report: KPI cards, monthly sales against target, sales by region and category, and the top products" width="100%"></a>

@@ -18,19 +18,11 @@
 - 📊 Business Analyst with experience at **Groww** (fintech) and **Noon** (e-commerce), across marketing, acquisition, engagement and retention
 - 🔎 I turn business questions into SQL, dashboards and experiments, and the results into decisions
 - 🛠️ I work end to end: requirements, data cleaning, modelling, reporting and the final recommendation
-- 🌱 Currently learning **Python** and **agentic AI** to automate everyday analysis
+- 🌱 Currently working on **AI workflows** to automate everyday analysis
 
 ### 🧰 Tools and skills
 
-<p>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI4IiByeT0iMyIvPjxwYXRoIGQ9Ik00IDV2MTRjMCAxLjY2IDMuNTggMyA4IDNzOC0xLjM0IDgtM1Y1Ii8%2BPHBhdGggZD0iTTQgMTJjMCAxLjY2IDMuNTggMyA4IDNzOC0xLjM0IDgtMyIvPjwvc3ZnPg%3D%3D" alt="SQL">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjIiLz48cGF0aCBkPSJNMyA5aDE4TTMgMTVoMThNOSAzdjE4Ii8%2BPC9zdmc%2B" alt="Excel">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iIzFiMWIxYiI%2BPHJlY3QgeD0iMi41IiB5PSIxMiIgd2lkdGg9IjUiIGhlaWdodD0iMTAiIHJ4PSIxLjIiLz48cmVjdCB4PSI5LjUiIHk9IjciIHdpZHRoPSI1IiBoZWlnaHQ9IjE1IiByeD0iMS4yIi8%2BPHJlY3QgeD0iMTYuNSIgeT0iMiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjIiLz48L2c%2BPC9zdmc%2B" alt="Power BI">
-  <img src="https://img.shields.io/badge/Google%20BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="Google BigQuery">
-  <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio">
-  <img src="https://img.shields.io/badge/Ads%20Data%20Hub-34A853?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads Data Hub">
-  <img src="https://img.shields.io/badge/Python%20%28learning%29-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python (learning)">
-</p>
+SQL | Excel | Power BI | Google BigQuery | Looker Studio
 
 ### 📊 Featured projects
 

@@ -2,13 +2,12 @@
 
 <p>
 <a href="https://drive.google.com/file/d/1ylTXkHNHVkd7sISUuq68f6c1c5xXEaT9/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-resume.png"><img src="assets/light/btn-resume.png" alt="Resume" width="118"></picture></a>
-<a href="https://github.com/sushmita26de-debug/Shelfwatch-AI-Inventory-Copilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-shelfwatch.png"><img src="assets/light/btn-shelfwatch.png" alt="AI Copilot" width="133"></picture></a>
+<a href="https://github.com/sushmita26de-debug/Shelfwatch-AI-Inventory-Copilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-shelfwatch.png"><img src="assets/light/btn-shelfwatch.png" alt="Dark Store AI Copilot" width="209"></picture></a>
 <a href="https://github.com/sushmita26de-debug/Loan-Risk-Analytics-LendingClub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-loan.png"><img src="assets/light/btn-loan.png" alt="Loan Risk Analytics" width="194"></picture></a>
-<a href="https://github.com/sushmita26de-debug/Retail-Sales-Dashboard-Aurora-Living"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-retail.png"><img src="assets/light/btn-retail.png" alt="Retail Sales Dashboard" width="219"></picture></a>
 <a href="https://www.linkedin.com/in/sushmita26de/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-linkedin.png"><img src="assets/light/btn-linkedin.png" alt="LinkedIn" width="123"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/skills.png"><img src="assets/light/skills.png" alt="Skills and Expertise. Data: SQL, Google BigQuery, Advanced Excel, Python. AI: Gemini API, LLM Evals, Claude Code. BI and reporting: Power BI, Looker Studio. Domains: FinTech, Ecommerce, Marketing, Retention." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/skills.png"><img src="assets/light/skills.png" alt="Skills and Expertise. Data and AI: SQL, Google BigQuery, Python, Gemini API, LLM Evals, Claude Code. BI and reporting: Power BI, Looker Studio, Advanced Excel. Domains: FinTech, Ecommerce, Marketing, Retention." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects-title.png"><img src="assets/light/projects-title.png" alt="Featured Projects" width="100%"></picture>
 
